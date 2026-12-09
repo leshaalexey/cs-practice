@@ -73,4 +73,4 @@ fig, axes = plt.subplots(1, 2, figsize=(12, 4))
 plot_library(axes[0])
 plot_courses(axes[1])
 fig.suptitle("Данные студенческого кампуса")
-save_chart(fig, "05_two_panels.png")/
+save_chart(fig, "05_two_panels.png")
